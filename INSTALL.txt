@@ -1,0 +1,21 @@
+PAPERHEAD SANDBOX
+=================
+
+Install
+-------
+1. In Steam, right-click PAPERHEAD > Manage > Browse local files.
+2. Extract the zip into that folder (the one with PAPERHEAD.exe). Allow it to merge folders.
+3. Linux / Steam Deck only: right-click PAPERHEAD > Properties > Launch options, and paste:
+       WINEDLLOVERRIDES="winhttp=n,b" %command%
+4. Start the game and press F2.
+
+Saving, achievements and leaderboards switch off as soon as you use the sandbox,
+and stay off until you restart the game, so your campaign is never touched.
+
+Uninstall
+---------
+Delete the BepInEx/plugins/PaperheadSandbox folder. To remove BepInEx as well, also delete
+winhttp.dll, doorstop_config.ini, .doorstop_version, changelog.txt and the BepInEx folder.
+
+Settings: BepInEx/config/local.paperhead.sandbox.cfg (or the Keys tab in the menu).
+Problems: BepInEx/LogOutput.log.
